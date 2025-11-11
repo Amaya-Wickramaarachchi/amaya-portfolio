@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amaya Wickramaarachchi | Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0c1015; /* Slightly deeper dark background */
+            color: #c9d1d9;
+            scroll-behavior: smooth;
+        }
+        .section-title {
+            position: relative;
+            margin-bottom: 2.5rem; /* Increased margin */
+            display: inline-block;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+            width: 50%;
+            height: 4px;
+            background-color: #0ea5e9; /* Electric Blue accent (sky-500) */
+            border-radius: 9999px;
+        }
+        .hero-title-glow {
+            text-shadow: 0 0 10px rgba(14, 165, 236, 0.4); /* Subtle glow */
+        }
+        /* Custom subtle grid background for the Hero section */
+        #hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.05; /* Very subtle */
+            background-image: linear-gradient(to right, #1e293b 1px, transparent 1px),
+                              linear-gradient(to bottom, #1e293b 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-gray-900/95 backdrop-blur-md shadow-lg border-b border-gray-700">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#hero" class="text-2xl font-extrabold text-white hover:text-sky-400 transition duration-300 transform hover:scale-105">
+                &lt;Amaya/&gt;
+            </a>
+            <div class="space-x-6 hidden md:flex">
+                <a href="#about" class="flex items-center text-gray-300 hover:text-sky-400 text-sm font-medium transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    About
+                </a>
+                <a href="#skills" class="flex items-center text-gray-300 hover:text-sky-400 text-sm font-medium transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 2-3c.8-.5 1-1.6 0-2.2l-5.1-4c-.7-.5-1.7-.5-2.4 0L7.1 8c-.6.5-.8 1.5-.2 2.1l1.6 1.6"/><path d="m14.2 14.2-1.6-1.6"/><path d="M15.4 17.5L7.8 9.9"/><path d="M13.8 22 20 15.8"/><path d="m2 14 6 6"/></svg>
+                    Skills
+                </a>
+                <a href="#projects" class="flex items-center text-gray-300 hover:text-sky-400 text-sm font-medium transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4a2 2 0 0 1 2-2h8.5L22 7.5V20a2 2 0 0 1-2 2H4"/><polyline points="14 2 14 8 20 8"/></svg>
+                    Projects
+                </a>
+                <a href="#contact" class="flex items-center text-gray-300 hover:text-sky-400 text-sm font-medium transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-3"/><path d="M12 13V2"/><path d="m4 8 8-8 8 8"/></svg>
+                    Contact
+                </a>
+            </div>
+            <!-- Mobile Menu Placeholder (Not fully implemented, but shows responsiveness) -->
+            <button class="md:hidden text-gray-300 hover:text-sky-400 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto">
+        <!-- Hero Section -->
+        <section id="hero" class="relative py-20 md:py-32 px-4 sm:px-6 lg:px-8 text-center min-h-screen flex items-center justify-center overflow-hidden">
+            <div class="relative z-10 max-w-4xl">
+                <div class="w-32 h-32 mx-auto mb-6 bg-gray-700 rounded-full flex items-center justify-center border-4 border-sky-400/50 overflow-hidden shadow-xl">
+                    <!-- Placeholder Image (Update with actual profile picture URL) -->
+                    <img src="https://placehold.co/128x128/1f2937/a0aec0?text=A+W" alt="Profile Picture Placeholder" class="object-cover w-full h-full" onerror="this.src='https://placehold.co/128x128/1f2937/a0aec0?text=A+W';">
+                </div>
+                <p class="text-sky-400 text-lg md:text-xl mb-3 font-semibold tracking-widest uppercase">Hi, I'm Amaya Wickramaarachchi</p>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-8 leading-tight hero-title-glow">
+                    Networking & <span class="text-sky-500">Web Development Undergraduate.</span>
+                </h1>
+                <p class="text-gray-400 text-lg mb-10 max-w-2xl mx-auto">
+                    Motivated undergraduate in Networking and Mobile Computing seeking an internship to gain practical experience in software and web development. Interested in applying technical knowledge to real projects and learning from industry professionals.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#projects" class="inline-flex items-center justify-center bg-sky-600 hover:bg-sky-500 text-white font-bold py-3 px-8 rounded-xl shadow-lg shadow-sky-500/40 transition duration-300 transform hover:scale-[1.05]">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4a2 2 0 0 1 2-2h8.5L22 7.5V20a2 2 0 0 1-2 2H4"/><polyline points="14 2 14 8 20 8"/></svg>
+                        View My Projects
+                    </a>
+                    <a href="#contact" class="inline-flex items-center justify-center text-gray-300 hover:text-sky-400 font-medium py-3 px-8 rounded-xl border border-gray-600 hover:border-sky-400 transition duration-300 transform hover:bg-gray-800">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-3"/><path d="M12 13V2"/><path d="m4 8 8-8 8 8"/></svg>
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 md:py-32 px-4 sm:px-6 lg:px-8 border-t border-gray-800">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="section-title text-3xl md:text-4xl font-bold text-white mb-10">About Me</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <div class="md:col-span-2 text-lg text-gray-300 space-y-4">
+                        <p>
+                            I am a highly motivated undergraduate currently pursuing a Bachelor of Information Technology (Hons.) in **Networking and Mobile Computing** at Horizon Campus (2022 - Present). I am actively seeking an internship opportunity to translate academic knowledge into practical, industry-relevant experience.
+                        </p>
+                        <p>
+                            My academic background has provided me with a strong foundation in **programming languages** (Python, Java, JavaScript), **web technologies** (HTML, CSS), and **networking fundamentals** (VLANS, WLAN configuration). I am adaptable, a strong team player, and focused on developing scalable and user-friendly technical solutions.
+                        </p>
+                        <p>
+                             I'm also gaining valuable experience in **project management** through my role as an Executive Committee Member of the Horizon Campus Student Council.
+                        </p>
+                    </div>
+                    <div class="md:col-span-1 bg-gray-800 p-8 rounded-xl shadow-2xl border border-gray-700">
+                        <h3 class="text-xl font-semibold text-sky-400 mb-4 border-b border-gray-700 pb-2">Key Details</h3>
+                        <ul class="text-gray-300 space-y-3">
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-2 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><strong>Degree:</strong> B.I.T. (Hons.)</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-2 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 17h5l-1.44-2.88a2 2 0 0 0-1.63-1.12h-1.85a2 2 0 0 0-1.63 1.12zM12 2v20"/><path d="M12 7H5c-.55 0-1-.45-1-1v-.5c0-.55.45-1 1-1h7"/><path d="M12 17h5c.55 0 1 .45 1 1v.5c0 .55-.45 1-1 1h-5"/></svg><strong>Major:</strong> Networking and Mobile Computing</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-2 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><strong>University:</strong> Horizon Campus, Malabe</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-2 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 17h5l-1.44-2.88a2 2 0 0 0-1.63-1.12h-1.85a2 2 0 0 0-1.63 1.12zM12 2v20"/><path d="M12 7H5c-.55 0-1-.45-1-1v-.5c0-.55.45-1 1-1h7"/><path d="M12 17h5c.55 0 1 .45 1 1v.5c0 .55-.45 1-1 1h-5"/></svg><strong>Focus:</strong> Web Dev, Networking, IoT, Python, Java</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section - No changes needed, already uses icons -->
+        <section id="skills" class="py-20 md:py-32 px-4 sm:px-6 lg:px-8 border-t border-gray-800">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="section-title text-3xl md:text-4xl font-bold text-white mb-10">Technical Skills</h2>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8">
+                    <!-- Skill Card 1: Programming -->
+                    <div class="p-6 bg-gray-800 rounded-xl shadow-xl border border-gray-700 hover:shadow-sky-500/20 transition duration-300 transform hover:scale-105 hover:bg-gray-700/50">
+                        <!-- Code Icon (Inline SVG) -->
+                        <svg class="w-8 h-8 text-sky-400 mb-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        <h3 class="text-xl font-semibold text-white">Programming</h3>
+                        <p class="text-gray-400 text-sm mt-1">Python, Java, PHP, JavaScript, SQL</p>
+                    </div>
+                    <!-- Skill Card 2: Web & DB -->
+                    <div class="p-6 bg-gray-800 rounded-xl shadow-xl border border-gray-700 hover:shadow-sky-500/20 transition duration-300 transform hover:scale-105 hover:bg-gray-700/50">
+                        <!-- Database Icon (Inline SVG) -->
+                        <svg class="w-8 h-8 text-green-400 mb-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>
+                        <h3 class="text-xl font-semibold text-white">Web & Databases</h3>
+                        <p class="text-gray-400 text-sm mt-1">HTML, CSS, MySQL, Firebase, Git/GitHub</p>
+                    </div>
+                    <!-- Skill Card 3: Networking -->
+                    <div class="p-6 bg-gray-800 rounded-xl shadow-xl border border-gray-700 hover:shadow-sky-500/20 transition duration-300 transform hover:scale-105 hover:bg-gray-700/50">
+                        <!-- Server Icon (Inline SVG) -->
+                        <svg class="w-8 h-8 text-red-400 mb-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><path d="M6 6h.01"/><path d="M6 18h.01"/></svg>
+                        <h3 class="text-xl font-semibold text-white">Networking & IoT</h3>
+                        <p class="text-gray-400 text-sm mt-1">VLANS, WLAN config, Cisco Packet Tracer, Arduino</p>
+                    </div>
+                    <!-- Skill Card 4: Soft Skills -->
+                    <div class="p-6 bg-gray-800 rounded-xl shadow-xl border border-gray-700 hover:shadow-sky-500/20 transition duration-300 transform hover:scale-105 hover:bg-gray-700/50">
+                        <!-- Users Icon (Inline SVG) -->
+                        <svg class="w-8 h-8 text-yellow-400 mb-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        <h3 class="text-xl font-semibold text-white">Soft Skills</h3>
+                        <p class="text-gray-400 text-sm mt-1">Project Management, Teamwork, Adaptability</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 md:py-32 px-4 sm:px-6 lg:px-8 border-t border-gray-800">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="section-title text-3xl md:text-4xl font-bold text-white mb-10">Featured Projects</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+                    <!-- Project Card 1: Aura Beauty E-commerce Website -->
+                    <div class="bg-gray-800 rounded-xl shadow-2xl border border-gray-700 overflow-hidden group hover:shadow-sky-500/30 transition duration-500">
+                        <!-- Placeholder Image -->
+                        <div class="h-48 bg-gray-700 flex items-center justify-center group-hover:opacity-80 transition duration-300">
+                            <img src="https://placehold.co/600x300/1f2937/a0aec0?text=Aura+Beauty+Website" alt="Aura Beauty E-commerce Website Mockup" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x300/1f2937/a0aec0?text=Aura+Beauty+Website';">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-sky-400 mb-2 flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mr-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.72a2 2 0 0 0 2-1.58L23.8 6.42a1 1 0 0 0-.96-1.42H5.16"/></svg>
+                                Aura Beauty E-commerce Website
+                            </h3>
+                            <p class="text-gray-400 mb-4">Developed a full e-commerce solution including user account management, shopping cart features, and a product catalog.</p>
+                            <div class="flex flex-wrap gap-2 text-sm mb-4">
+                                <span class="px-3 py-1 bg-sky-700/30 text-sky-300 rounded-full font-medium">PHP</span>
+                                <span class="px-3 py-1 bg-sky-700/30 text-sky-300 rounded-full font-medium">MySQL</span>
+                                <span class="px-3 py-1 bg-sky-700/30 text-sky-300 rounded-full font-medium">HTML/CSS</span>
+                            </div>
+                            <!-- Update # with the actual project link if available -->
+                            <a href="#" class="inline-flex items-center text-sky-400 hover:text-sky-300 font-medium transition duration-300">
+                                View Project Details
+                                <svg xmlns="http://www.w3.org/2000/svg" class="ml-2 w-4 h-4 group-hover:translate-x-1 transition duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2: Knowly Mobile App -->
+                    <div class="bg-gray-800 rounded-xl shadow-2xl border border-gray-700 overflow-hidden group hover:shadow-sky-500/30 transition duration-500">
+                        <!-- Placeholder Image -->
+                        <div class="h-48 bg-gray-700 flex items-center justify-center group-hover:opacity-80 transition duration-300">
+                            <img src="https://placehold.co/600x300/1f2937/a0aec0?text=Knowly+Mobile+App" alt="Knowly Mobile App Mockup" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x300/1f2937/a0aec0?text=Knowly+Mobile+App';">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-sky-400 mb-2 flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mr-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                                Knowly Mobile App
+                            </h3>
+                            <p class="text-gray-400 mb-4">A mobile application developed for resource access, user profile editing, and engaging quizzes.</p>
+                            <div class="flex flex-wrap gap-2 text-sm mb-4">
+                                <span class="px-3 py-1 bg-sky-700/30 text-sky-300 rounded-full font-medium">Android Studio</span>
+                                <span class="px-3 py-1 bg-sky-700/30 text-sky-300 rounded-full font-medium">Firebase</span>
+                                <span class="px-3 py-1 bg-sky-700/30 text-sky-300 rounded-full font-medium">Mobile Dev</span>
+                            </div>
+                            <!-- Update # with the actual project link if available -->
+                            <a href="#" class="inline-flex items-center text-sky-400 hover:text-sky-300 font-medium transition duration-300">
+                                View App Details
+                                <svg xmlns="http://www.w3.org/2000/svg" class="ml-2 w-4 h-4 group-hover:translate-x-1 transition duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications/Education CTA (New Section for better flow) -->
+        <section class="py-20 md:py-32 px-4 sm:px-6 lg:px-8 border-t border-gray-800 text-center">
+            <div class="max-w-3xl mx-auto bg-gray-900 p-8 rounded-xl border border-sky-600/50 shadow-2xl shadow-sky-900/40">
+                <h3 class="text-2xl font-bold text-white mb-4">Certifications & Education</h3>
+                <p class="text-gray-400 mb-6">Explore my formal education and latest industry certifications to understand my commitment to continuous learning in Networking and Development.</p>
+                <!-- This links to a potential CV download or a dedicated page (currently the same as contact) -->
+                <a href="#contact" class="inline-block bg-transparent border border-sky-500 text-sky-400 hover:bg-sky-600 hover:text-white font-bold py-3 px-8 rounded-xl transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><line x1="10" x2="8" y1="9" y2="9"/></svg>
+                    Review Credentials
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 md:py-32 px-4 sm:px-6 lg:px-8 border-t border-gray-800">
+            <div class="max-w-xl mx-auto text-center">
+                <h2 class="section-title mx-auto text-3xl md:text-4xl font-bold text-white mb-6">Let's Connect</h2>
+                <p class="text-gray-400 text-lg mb-8">
+                    I'm currently open to new opportunities, collaborations, and projects. Send me a message, and let's build something great together.
+                </p>
+
+                <!-- Simple Contact Card (Placeholder form functionality) -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-2xl border border-gray-700 text-left hover:shadow-sky-500/10 transition duration-300">
+                    <form action="#" method="POST" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-300">Your Name</label>
+                            <input type="text" id="name" name="name" class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-lg shadow-inner text-white focus:ring-sky-500 focus:border-sky-500 p-3 placeholder:text-gray-500" placeholder="Jane Doe" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-300">Email Address</label>
+                            <input type="email" id="email" name="email" class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-lg shadow-inner text-white focus:ring-sky-500 focus:border-sky-500 p-3 placeholder:text-gray-500" placeholder="you@example.com" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-300">Message</label>
+                            <textarea id="message" name="message" rows="4" class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-lg shadow-inner text-white focus:ring-sky-500 focus:border-sky-500 p-3 placeholder:text-gray-500" placeholder="Tell me about your project or opportunity..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-sky-600 hover:bg-sky-500 text-white font-bold py-3 rounded-xl shadow-lg shadow-sky-500/30 transition duration-300 transform hover:scale-[1.01]">
+                            Send Message
+                        </button>
+                    </form>
+                    <p class="mt-8 text-center text-sm text-gray-500">
+                        (Note: This form requires backend integration to actually send the email.)
+                    </p>
+                </div>
+
+                <div class="mt-10 space-y-3">
+                    <p class="text-lg text-white flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-3 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.83 1.83 0 0 1-2.06 0L2 7"/></svg>Direct Email: <a href="mailto:amayawickramaarachchi@gmail.com" class="text-sky-400 hover:text-sky-300 transition duration-300 ml-2">amayawickramaarachchi@gmail.com</a></p>
+                    <p class="text-lg text-white flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-3 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-3"/><path d="M12 13V2"/><path d="m4 8 8-8 8 8"/></svg>Contact No: <a href="tel:+94716940707" class="text-sky-400 hover:text-sky-300 transition duration-300 ml-2">+94 71 694 0707</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 mt-12">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center text-gray-500 text-sm">
+            <p>&copy; 2025 Amaya Wickramaarachchi. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 sm:mt-0">
+                <a href="https://github.com/Amaya-Wickramaarachchi" target="_blank" class="hover:text-sky-400 transition duration-300 flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.6.45.45 0 0 1 .55-.5A13.49 13.49 0 0 0 22 13.5v-1a13.49 13.49 0 0 0-7.4-1.4.45.45 0 0 1-.55-.5A4.8 4.8 0 0 0 15 6V2"/><circle cx="12" cy="12" r="10"/></svg>
+                    GitHub
+                </a>
+                <a href="https://linkedin.com/in/amaya-wickramaarachchi" target="_blank" class="hover:text-sky-400 transition duration-300 flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    LinkedIn
+                </a>
+                <a href="#" target="_blank" class="hover:text-sky-400 transition duration-300 flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><line x1="10" x2="8" y1="9" y2="9"/></svg>
+                    Curriculum Vitae
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for smooth scrolling (optional, but nice UX) -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                // Check if the href is exactly '#' or empty. If so, prevent default action but skip querySelector.
+                // If the href is a valid ID (e.g., #about), proceed with smooth scrolling.
+                const href = this.getAttribute('href');
+                if (href === '#' || href === '') {
+                    e.preventDefault();
+                    return; // Stop here for placeholder links
+                }
+
+                // If it's a valid ID, prevent default and scroll
+                e.preventDefault();
+                
+                // Only attempt querySelector if the href is not '#' or empty, avoiding the SyntaxError
+                const targetElement = document.querySelector(href);
+
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
